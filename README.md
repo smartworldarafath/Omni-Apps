@@ -24,6 +24,12 @@
 [![Install](https://img.shields.io/badge/Install-FF2D78?style=for-the-badge&labelColor=000000)](#installation)
 [![Tech Stack](https://img.shields.io/badge/Tech_Stack-00F0FF?style=for-the-badge&labelColor=000000)](#tech-stack)
 
+<p align="center">
+  <a href="https://github.com/smartworldarafath/Omni-Apps/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Omni-Apps/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/Omni-Apps/"><img src="https://hits.sh/github.com/smartworldarafath/Omni-Apps.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Omni-Apps/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Omni-Apps?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 </div>
 
 ---
@@ -34,12 +40,6 @@
 > unofficial and may be tampered with. Always verify the signature.
 
 <a id="features"></a>
-
-<p align="center">
-  <a href="https://github.com/smartworldarafath/Omni-Apps/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Omni-Apps/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Omni-Apps/"><img src="https://hits.sh/github.com/smartworldarafath/Omni-Apps.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
-  <a href="https://github.com/smartworldarafath/Omni-Apps/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Omni-Apps?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
-</p>
 
 ## ✨ Features
 
@@ -162,7 +162,6 @@ Everything else — the six-source scanner, Trust Score, comparison mode, widget
 - [Backdrop](https://github.com/Kyant0/Backdrop) — real-time blur for the Liquid Glass Pro themes
 
 <a id="contributing"></a>
-
 
 ---
 
